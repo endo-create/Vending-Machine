@@ -20,7 +20,7 @@ L'integrazione con **Swagger UI** permette di testare le API in tempo reale. Una
 `http://localhost:8080/swagger-ui/index.html`
 
 ## ⚙️ Configurazione e Avvio
-1. **Database**: Creare un database PostgreSQL denominato `vending_machine`.
+1. **Database**: Creare un database PostgreSQL denominato `vendingmachine_db`.
 2. **Configurazione**: Aggiornare le credenziali di accesso (`spring.datasource.username` e `password`) nel file `src/main/resources/application.properties`.
 3. **Build**: Compilare il progetto tramite Maven:
    ```bash
